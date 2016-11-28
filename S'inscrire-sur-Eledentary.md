@@ -2,7 +2,6 @@
 _Pour qu'un étudiant puisse s'inscrire sur sur Eledentary, il faut que le site accepte les inscriptions. Ce paramètre est accessible aux administrateurs sur la page de configuration ( voir [paramètres le site](https://github.com/jabossu/Eledentary/wiki/%C3%8Atre-administrateur-sur-Eledentary#param%C3%A8tres-du-site) )_
 
 Le lien vers les inscriptions est affiché sous la fenêtre de connexion de la page d'accueil.
-![screenshot de la page d'accueil](http://hpics.li/db7b993)
 
 Lors de l'inscription, les soignants doivent remplir un formulaire comprenant les informations suivantes :
 > **Nota Bene :** ce formulaire à été fait selon les besoins de la CMC. Dans des versions futures, il sera plus flexible et pourra être configuré à volonté.
