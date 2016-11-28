@@ -7,4 +7,6 @@ Eledentary est capable de gérer de très larges bases de données de patients e
 * Réserver un patient pour être le seul soignant à y avoir accès
 * Limiter le nombre de réservations possibles par soignants
 * Des outils pour faciliter le travail des administrateurs dans al gestion de la communauté
+# À qui s'adresse Eledentary
+Eledentary a été créé pour correspondre aux besoins des étudiants de médecine dentaire de l'UMF Cluj-Napoca. Parce que nous sommes encore très tôt dans le développement de cet outil, nous n'avons pas encore diversifié les options disponibles, mais cela est prévu par la suite afin de faciliter l'ajout de fonctions et une plus grande diversité et versatilité.
 *  Un support multilingue
