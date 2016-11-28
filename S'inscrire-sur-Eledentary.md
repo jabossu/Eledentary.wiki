@@ -10,6 +10,8 @@ Lors de l'inscription, les soignants doivent remplir un formulaire comprenant le
 * adresse email (elle sera vérifiée par la suite)
 * année d'étude
 
+**Le soignant à l'obligation de maintenir les informations de son profil à jour !**
+
 ## Comme patient
 ### Inscription autonome (voie habituelle)
 Les patients peuvent s'inscrire dans la base de données seul depuis une page spécialement prévue pour cela. Cette page peut facilement être incorporée sur un autre site internet afin de la rendre plus visible et accessible.
